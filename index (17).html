@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>This is my Msg to Mi Reina Ammu</title>
+<meta name="description" content="A rose made of tiny I love you phrases in many languages. For Ammu.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌹</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,500&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400&family=Noto+Sans:wght@400&family=Noto+Sans+Telugu&family=Noto+Sans+Devanagari&family=Noto+Sans+Tamil&family=Noto+Sans+Malayalam&family=Noto+Sans+Kannada&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#050205;--ink:#fbe9ef;--muted:#8b7380;--rose:#ff3d86;--mint:#5fe0a8;--line:#2a1520;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif}
+body{min-height:100vh;background:radial-gradient(80% 50% at 50% 30%,#2b0a1b 0%,var(--bg) 75%)}
+main{max-width:520px;margin:0 auto;padding:22px 14px 40px;display:flex;flex-direction:column;align-items:center}
+h1{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.9rem,8vw,2.6rem);line-height:1.12;text-align:center;margin:6px 8px 18px;text-wrap:balance;animation:in 1.6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.frame{position:relative;width:100%;aspect-ratio:9/12;border-radius:22px;border:1px solid var(--line);background:radial-gradient(70% 60% at 50% 45%,#12060d,#000);overflow:hidden}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+canvas:active{cursor:grabbing}
+.c{position:absolute;width:16px;height:16px;border:0 solid #7c6671;pointer-events:none}
+.c.a{top:12px;left:12px;border-top-width:1.5px;border-left-width:1.5px;border-top-left-radius:6px}
+.c.b{top:12px;right:12px;border-top-width:1.5px;border-right-width:1.5px;border-top-right-radius:6px}
+.c.d{bottom:12px;left:12px;border-bottom-width:1.5px;border-left-width:1.5px;border-bottom-left-radius:6px}
+.c.e{bottom:12px;right:12px;border-bottom-width:1.5px;border-right-width:1.5px;border-bottom-right-radius:6px}
+.pills{position:absolute;top:16px;left:0;right:0;display:flex;gap:6px;justify-content:center;pointer-events:none}
+.pills span{font-size:.72rem;padding:3px 10px;border-radius:99px;color:#4d3d46;border:1px solid transparent;transition:.4s}
+.pills span.done{color:var(--ink);border-color:#3a2a33}
+.pills span.on{background:var(--rose);color:#16040c;font-weight:600}
+.tools{position:absolute;right:20px;top:52px;display:flex;flex-direction:column;gap:8px}
+.tools button{width:38px;height:38px;padding:0;margin:0;border-radius:50%;background:rgba(10,4,8,.7);font-size:1.05rem;line-height:1;display:grid;place-items:center;}
+.tools button[aria-pressed=true]{border-color:var(--rose);color:var(--rose)}
+.zoomv{position:absolute;right:18px;top:238px;font:400 .62rem "JetBrains Mono",monospace;color:var(--muted);pointer-events:none}
+.stats{text-shadow:0 0 8px #000,0 0 14px #000;position:absolute;left:26px;bottom:34px;display:flex;gap:18px;pointer-events:none}
+.stats b{display:block;font-size:1.7rem;line-height:1;font-weight:600}
+.stats b.s{font-size:1.05rem;color:#d8c5cd}
+.stats small{font-size:.58rem;letter-spacing:.06em;color:var(--muted)}
+.bar{position:absolute;left:26px;right:26px;bottom:20px;height:2px;background:#241820;border-radius:2px;pointer-events:none}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff3d86,#ff8cb8);border-radius:2px}
+.time{position:absolute;right:26px;bottom:26px;font:400 .6rem "JetBrains Mono",monospace;color:var(--muted);pointer-events:none}
+.hint{margin:10px 0 0;font-size:.78rem;color:var(--muted);text-align:center}
+.big{margin:18px 0 4px;font-size:1.3rem;font-weight:600;text-align:center}.big em{font-style:normal;color:var(--rose)}
+.sub{font:400 .68rem "JetBrains Mono",monospace;color:var(--muted);text-align:center}
+.term{width:100%;margin-top:22px;border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:#08040a;font:400 .74rem/1.65 "JetBrains Mono",ui-monospace,monospace;min-height:200px;overflow:hidden}
+.term .h{display:flex;justify-content:space-between;color:#7f93a8;margin-bottom:8px}.term .h span+span{color:var(--mint)}
+.term .l{color:#c9bcc3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.term .l u{text-decoration:none;color:var(--mint);margin-right:6px}
+.term .l b{color:var(--rose);font-weight:400;margin-right:6px}.term .l.st{color:#e9dde3}
+.note{width:100%;margin-top:26px;text-align:center;opacity:0;transform:translateY(10px);transition:opacity 1.8s,transform 1.8s}
+.note.show{opacity:1;transform:none}
+.note p{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:1.25rem;line-height:1.6;margin:0 6px 10px;text-wrap:pretty}
+.note small{color:var(--muted)}
+button{font:inherit;color:var(--ink);background:none;border:1px solid var(--line);border-radius:99px;cursor:pointer}
+button:hover{border-color:var(--rose)}
+#again{display:block;margin:18px auto 0;font-size:.85rem;padding:8px 18px}
+button:focus-visible,canvas:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){h1{animation:none}.note{transition:none}}
+</style>
+</head>
+<body>
+<main>
+  <h1>This is my Msg to Mi Reina Ammu</h1>
+  <div class="frame" id="frame">
+    <canvas id="cv" tabindex="0" role="img" aria-label="A rose drawn from thousands of tiny I love you phrases in many languages. Scroll or pinch to zoom, drag to move."></canvas>
+    <i class="c a"></i><i class="c b"></i><i class="c d"></i><i class="c e"></i>
+    <div class="pills" id="pills"><span>bud</span><span>stem</span><span>bloom</span><span>read</span><span>love</span></div>
+    <div class="tools">
+      <button id="zin" type="button" aria-label="Zoom in">+</button>
+      <button id="zout" type="button" aria-label="Zoom out">−</button>
+      <button id="zreset" type="button" aria-label="Reset view">⟲</button>
+      <button id="orbit" type="button" aria-label="Turn slow rotation on or off" aria-pressed="true">↻</button>
+    </div>
+    <div class="zoomv" id="zv">1.0×</div>
+    <div class="stats"><div><b id="n1">0</b><small>PHRASES WOVEN</small></div><div><b class="s" id="n2">0</b><small>LANGUAGES</small></div></div>
+    <div class="bar"><i id="bar"></i></div><div class="time" id="time">00:00</div>
+  </div>
+  <p class="hint">Scroll or pinch to zoom in. Every line is a real “I love you”.</p>
+  <div class="big"><em id="n3">0</em> ways to say “i love you”</div>
+  <div class="sub" id="sub"></div>
+  <div class="term"><div class="h"><span>~/rose $ npm run bloom</span><span id="run">● running</span></div><div id="log"></div></div>
+  <section class="note" id="note"><p id="msg"></p><small>Always yours.</small><button id="again" type="button">Watch it bloom again</button></section>
+</main>
+<script>
+/* ===== PUT YOUR REAL MESSAGE HERE ===== */
+const MESSAGE="Every language I know runs out of words before my love for you does. Ammu, you are my favourite hello, and my forever.";
+
+const LOVE=[["telugu","నేను నిన్ను ప్రేమిస్తున్నాను"],["hindi","मैं तुमसे प्यार करता हूँ"],["tamil","நான் உன்னை காதலிக்கிறேன்"],["malayalam","ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു"],["kannada","ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ"],["spanish","Te amo, mi reina"],["french","Je t’aime"],["italian","Ti amo"],["german","Ich liebe dich"],["portuguese","Eu te amo"],["japanese","愛してる"],["korean","사랑해"],["chinese","我爱你"],["swahili","Nakupenda"],["zulu","Ngiyakuthanda"],["russian","Я тебя люблю"],["arabic","أحبك"],["turkish","Seni seviyorum"],["greek","Σε αγαπώ"],["english","I love you"]];
+const STAGE_LINES=["bud: one seed, one sentence","stem: growing up from the ground","bloom: petals open, outer to inner","read: a message for Ammu","love: one rose, only for you"];
+const $=id=>document.getElementById(id),cv=$("cv"),ctx=cv.getContext("2d"),pills=[...$("pills").children];
+$("msg").textContent=MESSAGE;$("n2").textContent=LOVE.length;$("sub").textContent=`one rose · ${LOVE.length} languages · pure code`;
+
+let W=0,H=0,DPR=1,dirty=true;
+function fit(){DPR=Math.min(devicePixelRatio||1,2);const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*DPR;cv.height=H*DPR;dirty=true}
+new ResizeObserver(fit).observe(cv);
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646};
+const sm=x=>x<0?0:x>1?1:x*x*(3-2*x),clamp=(x,a,b)=>x<a?a:x>b?b:x;
+
+/* ---- rose model: 5 rings of petals; every petal is a stack of text lines running across it ---- */
+const NP=[3,4,5,6,7],R0=[.07,.17,.28,.4,.52],LEN=[.55,.68,.8,.88,.95];
+const PHC=[.05,.1,.16,.22,.3],PHO=[.2,.32,.48,.62,.78],CURL=[0,.1,.25,.4,.6],BEND=[0,.1,.5,.8,1.05];
+const ROWS=[16,18,21,24,26],NPT=18,pets=[];
+const mk=(o)=>Object.assign({pts:new Float32Array(NPT*2),n:NPT,len:0,fs:4,key:0},o);
+const petalRows=[],outRows=[],stemRows=[],leafRows=[];
+for(let l=0;l<5;l++)for(let j=0;j<NP[l];j++){
+  const th=j*Math.PI*2/NP[l]+l*.9,pw=Math.PI/NP[l]*1.2;
+  const pet={l,rows:[],g:[[],[],[]],z:0,sl:0,out:null};pets.push(pet);
+  for(let r=0;r<ROWS[l];r++){const w=mk({l,th,pw,r,v:(r+.6)/(ROWS[l]+.2),e0:rnd()*.12,e1:rnd()*.12,ph:(l*7+j*3+r)%LOVE.length,br:new Float32Array(NPT),by:new Float32Array(NPT),bt:new Float32Array(NPT)});
+    petalRows.push(w);pet.rows.push(w);pet.g[w.v<.4?0:w.v<.75?1:2].push(w)}
+  pet.out=mk({l,th,pw,r:99,v:1,e0:0,e1:0,ph:0,br:new Float32Array(NPT),by:new Float32Array(NPT),bt:new Float32Array(NPT)});outRows.push(pet.out);
+}
+for(let i=0;i<14;i++)stemRows.push(mk({o:-1+2*i/13,ph:(i*3)%LOVE.length}));
+for(let k=0;k<2;k++)for(let i=0;i<12;i++)leafRows.push(mk({k,b:-.9+1.8*i/11,ph:(i+k*5)%LOVE.length}));
+
+/* ---- colours: 0-89 petals (6 depth slices x 5 rings x 3 heights), 90-95 stem, 96 leaves ---- */
+const colour=(k,al)=>{if(k<90){const sl=(k/15)|0,l=((k%15)/3)|0,vb=k%3;
+  return`hsla(${337-l},${Math.round(90-vb*12)}%,${[20,27,34,41,47][l]+vb*9+(l>=3&&vb==2?7:0)+(sl-2.5)*2.4}%,${al})`}
+  if(k<96)return`hsla(150,${60-(k-90)*6}%,${34+(k-90)*7}%,${al})`;return`rgba(95,224,168,${al})`};
+const COL=[],COLT=[];for(let k=0;k<97;k++){COL.push(colour(k,.9));COLT.push(colour(k,1))}
+const NB=97,B=[...Array(NB)].map(()=>[]);
+const ORDER=[90,91,92,93,94,95,96].concat([...Array(90).keys()]);
+const TL=.5,CT=Math.cos(TL),ST=Math.sin(TL);
+
+let t0=performance.now(),last=t0,lastBuild=0,shown=false,stage=-1,emitted=0,li=0,logs=[];
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;if(reduce)t0-=22000;
+let sorted=[],S=1,PX=0,PY=0,angBase=0,angOff=0,orbitOn=true,interacting=false,idleT=0,cacheKey=-1,sc={leaves:[],o:0};
+
+function baseRow(w,o,Rb){const l=w.l;
+  for(let i=0;i<NPT;i++){
+    const a=-1+w.e0+(2-w.e0-w.e1)*i/(NPT-1),v=clamp(w.v+(w.r<99?.012*Math.sin(a*5+w.r):0),0,1);
+    const fv=PHC[l]+(PHO[l]-PHC[l])*o+CURL[l]*o*v-(1-o)*BEND[l]*v;
+    let r=R0[l]+LEN[l]*v*Math.sin(fv);if(r<.03)r=.03;
+    const yu=LEN[l]*v*Math.cos(fv),env=.35+.65*Math.sin(Math.min(1,v*1.2+.1)*1.5708);
+    r+=.05*o*Math.sin(a*3+l)*v*v*v*(l/4);
+    w.br[i]=r*Rb;w.by[i]=yu*Rb;w.bt[i]=w.th+a*w.pw*env}
+  w.fs=Math.max(2.2,LEN[l]*Rb/ROWS[l]*.95);
+}
+function build(t){
+  B.forEach(a=>a.length=0);
+  const cx=W/2,R=Math.min(W*.27,H*.23),ground=H*.82,baseY=H*.42;
+  const gr=sm(t/1.6),sp=sm((t-2)/4.5),op=sm((t-6.5)/5.5),lp=sm((t-4)/3.5);
+  const Rb=R*(.35+.65*gr),L=ground-baseY,sway=Math.sin(t*.7)*2;
+  const cs=s=>cx+Math.sin(s*2.5)*R*.09+sway*s;
+  const by0=ground-L*sp-Rb*.1,bx=cs(sp),ang=angBase+angOff,o=op;
+  let phrases=0;
+  // stem rows
+  if(sp>.01){const hw=R*.115;for(const w of stemRows){let len=0;
+    for(let i=0;i<NPT;i++){const s=sp*i/(NPT-1),y=ground-L*s;w.pts[2*i]=cs(s)+w.o*hw*(1-.25*s)+Math.sin(s*9+w.o*3)*.8;w.pts[2*i+1]=y}
+    len=L*sp;w.len=len;w.fs=3.6;w.key=90+Math.min(5,Math.floor(Math.abs(w.o)*6));B[w.key].push(w);phrases+=len/(w.fs*7.7)}}
+  // leaves
+  sc.leaves.length=0;
+  if(lp>0){const defs=[[.42,1,R*1.35,R*.46],[.22,-1,R*1.2,R*.4]];
+    defs.forEach(([s,dir,len,w],k)=>{
+      const x0=cs(s),y0=ground-L*s,ln=len*lp,x1=x0+dir*ln,y1=y0-ln*.42,dx=x1-x0,dy=y1-y0,d=Math.hypot(dx,dy)||1,nx=-dy/d,ny=dx/d,ww=w*lp;
+      sc.leaves.push([x0,y0,x1,y1,nx,ny,ww,ln]);
+      for(const r of leafRows){if(r.k!==k)continue;
+        for(let i=0;i<NPT;i++){const a=i/(NPT-1),c=Math.sin(a*Math.PI)*ww*1.15*r.b;
+          r.pts[2*i]=x0+dx*a+nx*c;r.pts[2*i+1]=y0+dy*a+ny*c-ln*.05*Math.sin(a*Math.PI)}
+        r.len=d;r.fs=3.4;r.key=96;B[96].push(r);phrases+=d/(r.fs*7.7)}})}
+  sc.o=o;sc.lp=lp;sc.bx=bx;sc.by=by0;sc.Rb=Rb;
+  // petals
+  if(gr>.02){
+    const ck=o*1000+Rb;
+    if(ck!==cacheKey){cacheKey=ck;for(const w of petalRows)baseRow(w,o,Rb);for(const w of outRows)baseRow(w,o,Rb)}
+    const proj=w=>{let zs=0,len=0,px=0,py=0;
+      for(let i=0;i<NPT;i++){const th=w.bt[i]+ang,x=w.br[i]*Math.cos(th),z=w.br[i]*Math.sin(th),Y=w.by[i];
+        const X=bx+x,Yy=by0-Y*CT+z*ST;w.pts[2*i]=X;w.pts[2*i+1]=Yy;zs+=z*CT+Y*ST;
+        if(i){len+=Math.hypot(X-px,Yy-py)}px=X;py=Yy}
+      w.len=len;return zs/NPT};
+    for(const pt of pets){let zs=0;for(const w of pt.rows){zs+=proj(w);phrases+=w.len/(w.fs*7.7)}
+      pt.z=zs/pt.rows.length;proj(pt.out);pt.sl=Math.floor(clamp((pt.z/Rb+1.4)/2.8,0,.999)*6)}
+    sorted=pets.slice().sort((a,b)=>a.z-b.z);
+  }
+  sc.phrases=phrases;sc.gr=gr;
+}
+function polyPath(a){ctx.beginPath();for(const w of a){const p=w.pts,n=w.n;ctx.moveTo(p[0],p[1]);for(let i=1;i<n;i++)ctx.lineTo(p[2*i],p[2*i+1])}}
+function drawFurniture(d){
+  ctx.setLineDash([]);ctx.lineWidth=1.1/d;
+  for(const [x0,y0,x1,y1,nx,ny,ww,ln] of sc.leaves){const mx=(x0+x1)/2,my=(y0+y1)/2-ln*.05;
+    ctx.beginPath();ctx.moveTo(x0,y0);ctx.quadraticCurveTo(mx+nx*ww*1.6,my+ny*ww*1.6,x1,y1);ctx.quadraticCurveTo(mx-nx*ww*1.6,my-ny*ww*1.6,x0,y0);
+    ctx.fillStyle="rgba(6,38,26,.95)";ctx.fill();ctx.strokeStyle=`rgba(190,255,225,${.8*sc.lp})`;ctx.stroke()}
+  if(sc.o>.25){ctx.strokeStyle=`rgba(190,255,225,${sc.o*.8})`;
+    for(const k of[-1,-.5,.5,1]){ctx.beginPath();ctx.moveTo(sc.bx,sc.by+sc.Rb*.12);ctx.quadraticCurveTo(sc.bx+k*sc.Rb*.5,sc.by+sc.Rb*.3,sc.bx+k*sc.Rb*1.05,sc.by+sc.Rb*.12*(1-Math.abs(k)*.6));ctx.stroke()}}
+}
+function petalFill(pt){const rows=pt.rows,n=rows.length;ctx.beginPath();ctx.moveTo(rows[0].pts[0],rows[0].pts[1]);
+  for(let r=1;r<n;r++)ctx.lineTo(rows[r].pts[0],rows[r].pts[1]);
+  const o=pt.out.pts;for(let i=0;i<NPT;i++)ctx.lineTo(o[2*i],o[2*i+1]);
+  for(let r=n-1;r>=0;r--){const p=rows[r].pts;ctx.lineTo(p[2*(NPT-1)],p[2*(NPT-1)+1])}
+  ctx.closePath();ctx.fillStyle=`hsl(${337-pt.l},62%,${6+pt.l*2.4+pt.sl*1.3}%)`;ctx.fill()}
+function petalRim(pt,d){ctx.setLineDash([]);ctx.lineWidth=1.2/d;ctx.beginPath();const o=pt.out.pts;ctx.moveTo(o[0],o[1]);for(let i=1;i<NPT;i++)ctx.lineTo(o[2*i],o[2*i+1]);
+  ctx.strokeStyle=pt.sl>=3?"rgba(255,210,230,.7)":"rgba(255,210,230,.3)";ctx.stroke()}
+function paintLines(){
+  ctx.setTransform(DPR*S,0,0,DPR*S,DPR*(W/2*(1-S)+PX),DPR*(H/2*(1-S)+PY));
+  ctx.lineCap="butt";drawFurniture(S);
+  ctx.lineWidth=1.25/Math.min(S,2);ctx.setLineDash([2.4/Math.min(S,2),1.1/Math.min(S,2)]);
+  for(let k=90;k<97;k++){const a=B[k];if(!a.length)continue;polyPath(a);ctx.strokeStyle=COL[k];ctx.stroke()}
+  if(sc.gr>.02)for(const pt of sorted){petalFill(pt);ctx.lineCap="butt";ctx.lineWidth=1.25/Math.min(S,2);ctx.setLineDash([2.4/Math.min(S,2),1.1/Math.min(S,2)]);
+    for(let vb=0;vb<3;vb++){polyPath(pt.g[vb]);ctx.strokeStyle=COL[pt.sl*15+pt.l*3+vb];ctx.stroke()}
+    ctx.lineCap="round";petalRim(pt,S)}
+}
+/* ---- text mode: the real phrases, letter by letter along each line ---- */
+const FONT='10px "Noto Sans","Noto Sans Telugu","Noto Sans Devanagari","Noto Sans Tamil","Noto Sans Malayalam","Noto Sans Kannada",system-ui,sans-serif';
+let UNITS=[];
+function buildUnits(){ctx.setTransform(1,0,0,1,0,0);ctx.font=FONT;
+  const seg=window.Intl&&Intl.Segmenter?new Intl.Segmenter(undefined,{granularity:"grapheme"}):null;
+  UNITS=LOVE.map(([lang,str])=>{const parts=lang==="arabic"?[str]:seg?[...seg.segment(str)].map(x=>x.segment):Array.from(str);
+    return parts.map(c=>({c,w:ctx.measureText(c).width||5}))})}
+const SX=new Float32Array(NPT),SY=new Float32Array(NPT),SD=new Float32Array(NPT);
+function drawRowText(w){
+  const n=w.n,p=w.pts,rev=p[2*(n-1)]<p[0];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let i=0;i<n;i++){const j=rev?n-1-i:i,x=(p[2*j]-W/2)*S+W/2+PX,y=(p[2*j+1]-H/2)*S+H/2+PY;SX[i]=x;SY[i]=y;
+    if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}
+  if(x1<-30||x0>W+30||y1<-30||y0>H+30)return;
+  SD[0]=0;for(let i=1;i<n;i++)SD[i]=SD[i-1]+Math.hypot(SX[i]-SX[i-1],SY[i]-SY[i-1]);
+  const total=SD[n-1],fs=w.fs*S,k=fs*DPR/10,units=UNITS[w.ph];if(fs<3||total<fs)return;
+  let pos=0,ui=0,sg=0;
+  while(true){const u=units[ui%units.length];const cw=u.w*fs/10,mid=pos+cw/2;if(mid>total)break;
+    while(sg<n-2&&SD[sg+1]<mid)sg++;
+    const dd=SD[sg+1]-SD[sg]||1,tt=(mid-SD[sg])/dd,x=SX[sg]+(SX[sg+1]-SX[sg])*tt,y=SY[sg]+(SY[sg+1]-SY[sg])*tt;
+    if(x>-20&&x<W+20&&y>-20&&y<H+20){const ang=Math.atan2(SY[sg+1]-SY[sg],SX[sg+1]-SX[sg]),c=Math.cos(ang)*k,s=Math.sin(ang)*k;
+      ctx.setTransform(c,s,-s,c,x*DPR,y*DPR);ctx.fillText(u.c,0,0)}
+    pos+=cw;ui++;if(ui%units.length===0)pos+=fs*.55}
+}
+function paintText(){
+  ctx.setTransform(DPR*S,0,0,DPR*S,DPR*(W/2*(1-S)+PX),DPR*(H/2*(1-S)+PY));
+  ctx.lineCap="round";drawFurniture(Math.min(S,3));
+  ctx.font=FONT;ctx.textBaseline="middle";ctx.textAlign="center";
+  for(let k=90;k<97;k++){const a=B[k];if(!a.length)continue;ctx.fillStyle=COLT[k];for(const w of a)drawRowText(w)}
+  if(sc.gr>.02)for(const pt of sorted){
+    ctx.setTransform(DPR*S,0,0,DPR*S,DPR*(W/2*(1-S)+PX),DPR*(H/2*(1-S)+PY));petalFill(pt);petalRim(pt,Math.min(S,3));
+    ctx.font=FONT;ctx.textBaseline="middle";ctx.textAlign="center";
+    for(let vb=0;vb<3;vb++){ctx.fillStyle=COLT[pt.sl*15+pt.l*3+vb];for(const w of pt.g[vb])drawRowText(w)}}
+}
+function frame(now){
+  const t=(now-t0)/1000,dt=Math.min(.05,(now-last)/1000);last=now;
+  if(orbitOn&&S<=1.3&&!interacting&&!reduce&&t>13.5&&now-lastBuild>33){angBase+=(now-lastBuild)/1000*.28;dirty=true}
+  if(t<13.5)dirty=true;
+  if(dirty){dirty=false;lastBuild=now;
+    const m0=performance.now();
+    build(t);
+    ctx.setTransform(DPR,0,0,DPR,0,0);ctx.clearRect(0,0,W,H);
+    if(S>=2.4&&!interacting&&UNITS.length)paintText();else paintLines();
+    window.__ms=performance.now()-m0;
+    const n=Math.round(sc.phrases);$("n1").textContent=n.toLocaleString();$("n3").textContent=n.toLocaleString();$("zv").textContent=S.toFixed(1)+"×"}
+  const st=t<2?0:t<6.5?1:t<12.5?2:t<16?3:4,tt=Math.min(t,22);
+  $("bar").style.width=Math.min(100,tt/22*100)+"%";$("time").textContent="00:"+String(Math.floor(tt)).padStart(2,"0");
+  if(st!==stage){stage=st;pills.forEach((p,i)=>p.className=i===st?"on":i<st?"done":"");logs.push(`<div class="l st">${STAGE_LINES[st]}</div>`);render()}
+  while(t>emitted*.5+1){emitted++;const q=LOVE[li++%LOVE.length];logs.push(`<div class="l"><b>+</b><u>${q[0]}</u>${q[1]}</div>`);render()}
+  $("run").textContent=t>22?"● complete":"● running";
+  if(st>=3&&!shown){shown=true;$("note").classList.add("show")}
+  requestAnimationFrame(frame);
+}
+function render(){$("log").innerHTML=logs.slice(-8).join("")}
+function replay(){t0=performance.now();shown=false;stage=-1;emitted=0;li=0;logs.length=0;$("log").innerHTML="";$("note").classList.remove("show");cacheKey=-1;resetView()}
+
+/* ---- zoom & pan ---- */
+function limit(){const m=(S-1)*Math.max(W,H)/2+60;PX=clamp(PX,-m,m);PY=clamp(PY,-m,m)}
+function zoomAt(cx,cy,ns){ns=clamp(ns,1,10);const x=(cx-W/2-PX)/S+W/2,y=(cy-H/2-PY)/S+H/2;S=ns;PX=cx-W/2-(x-W/2)*S;PY=cy-H/2-(y-H/2)*S;if(S<=1.001){S=1;PX=PY=0}limit();touch()}
+function resetView(){S=1;PX=PY=0;angOff=0;touch()}
+function touch(){dirty=true;interacting=true;clearTimeout(idleT);idleT=setTimeout(()=>{interacting=false;dirty=true},160)}
+const ptrs=new Map();let pinch=null,lastTap=0;
+const rel=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+cv.addEventListener("pointerdown",e=>{cv.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,rel(e));
+  if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1]),S}}
+  else{const n=performance.now();if(n-lastTap<300){const [x,y]=rel(e);S>1.5?resetView():zoomAt(x,y,4)}lastTap=n}});
+cv.addEventListener("pointermove",e=>{if(!ptrs.has(e.pointerId))return;const p=ptrs.get(e.pointerId),n=rel(e);
+  if(ptrs.size===2&&pinch){ptrs.set(e.pointerId,n);const [a,b]=[...ptrs.values()];zoomAt((a[0]+b[0])/2,(a[1]+b[1])/2,pinch.S*Math.hypot(a[0]-b[0],a[1]-b[1])/pinch.d)}
+  else if(ptrs.size===1){const dx=n[0]-p[0],dy=n[1]-p[1];ptrs.set(e.pointerId,n);
+    if(S<=1.05)angOff+=dx*.012;else{PX+=dx;PY+=dy;limit()}touch()}});
+const up=e=>{ptrs.delete(e.pointerId);pinch=null};cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",up);
+cv.addEventListener("wheel",e=>{e.preventDefault();const [x,y]=rel(e);zoomAt(x,y,S*Math.exp(-e.deltaY*.0018))},{passive:false});
+cv.addEventListener("keydown",e=>{if(e.key==="+"||e.key==="=")zoomAt(W/2,H/2,S*1.4);else if(e.key==="-")zoomAt(W/2,H/2,S/1.4);else if(e.key==="0")resetView();
+  else if(S>1){const m={ArrowLeft:[40,0],ArrowRight:[-40,0],ArrowUp:[0,40],ArrowDown:[0,-40]}[e.key];if(m){PX+=m[0];PY+=m[1];limit();touch();e.preventDefault()}}});
+$("zin").onclick=()=>zoomAt(W/2,H/2,S*1.6);$("zout").onclick=()=>zoomAt(W/2,H/2,S/1.6);$("zreset").onclick=resetView;
+$("orbit").onclick=e=>{orbitOn=!orbitOn;e.currentTarget.setAttribute("aria-pressed",orbitOn)};
+$("again").onclick=replay;
+buildUnits();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{buildUnits();dirty=true});
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
